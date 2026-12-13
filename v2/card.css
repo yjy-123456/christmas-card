@@ -126,6 +126,7 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 .reading .cover[hidden] { display: none; }
 .letter-star { position: absolute; top: 1.65rem; right: 1.7rem; color: #906a36; font-size: 1.5rem; }
 .sheet h2 { margin: 0 0 .7rem; color: #633036; font-size: 1.9rem; font-weight: 500; letter-spacing: .09em; }
+.salutation { margin: 0 0 .45rem; font-size: 1rem; letter-spacing: .06em; }
 .sheet h2:focus-visible { outline: 2px solid #826336; }
 .message { font-size: 1rem; line-height: 1.85; }
 .message p { margin: 0; }

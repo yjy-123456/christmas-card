@@ -2,11 +2,46 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./v2/">
-  <title>正在打开圣诞贺卡</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#30261f">
+  <title>给敏敏的圣诞来信</title>
+  <meta name="description" content="敏敏，炉火正暖，桌上有一封给你的圣诞来信。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="card.css">
+  <script src="card.js" defer></script>
 </head>
 <body>
-  <p>正在打开贺卡。如果没有自动跳转，请点击<a href="./v2/">打开圣诞贺卡</a>。</p>
+  <main class="room">
+    <div class="scenery" role="img" aria-label="冬夜的小屋。砖壁炉映亮木桌，拱窗外飘雪，一颗红玻璃球挂在右侧的圣诞树上。">
+      <div class="view wide"></div>
+      <div class="view close"></div>
+    </div>
+    <div class="desk">
+      <article class="book" aria-label="圣诞贺卡">
+        <section class="sheet" id="letter" aria-labelledby="greeting" inert aria-hidden="true">
+          <span class="letter-star" aria-hidden="true">✧</span>
+          <p class="salutation">亲爱的敏敏：</p>
+          <h2 id="greeting" tabindex="-1">圣诞快乐</h2>
+          <div class="message">
+            <p>愿这个冬天，有温暖的灯光照亮你的归途，<br>有惦念的人陪伴你的每一天。</p>
+            <p>愿平安与喜悦，常伴你左右。</p>
+          </div>
+          <p class="sign" lang="en">Merry Christmas &amp; Best Wishes</p>
+          <button id="copy" class="copy" type="button">复制链接</button>
+          <p id="notice" class="notice" role="status" aria-live="polite"></p>
+        </section>
+        <div class="cover">
+          <div class="binding" aria-hidden="true"></div>
+          <span class="window" aria-hidden="true"></span>
+          <div class="inscription">
+            <h1>给敏敏的<br>一封信</h1>
+            <span lang="en">A Christmas letter</span>
+          </div>
+          <button class="ribbon" id="open" type="button" aria-controls="letter" aria-expanded="false">打开贺卡 <span aria-hidden="true">✧</span></button>
+        </div>
+      </article>
+    </div>
+    <noscript><p class="noscript">亲爱的敏敏，圣诞快乐。愿这个冬天，有温暖的灯光照亮你的归途，有惦念的人陪伴你的每一天。愿平安与喜悦，常伴你左右。</p></noscript>
+  </main>
 </body>
 </html>

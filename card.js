@@ -1,5 +1,4 @@
 const openButton = document.querySelector('#open');
-const closeButton = document.querySelector('#close');
 const reader = document.querySelector('.reader');
 const motion = document.querySelector('#motion');
 const full = document.querySelector('#fullscreen');
@@ -31,7 +30,6 @@ function setReading(reading) {
   focus.focus({preventScroll: true});
 }
 openButton.addEventListener('click', () => setReading(true));
-closeButton.addEventListener('click', () => setReading(false));
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && !document.fullscreenElement && !reader.hidden) setReading(false);
 });
@@ -71,14 +69,4 @@ if (document.fullscreenEnabled) {
   });
 }
 
-document.querySelector('#copy').addEventListener('click', async () => {
-  const local = location.protocol === 'file:' ||
-    ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
-  try {
-    await navigator.clipboard.writeText(location.href);
-    feedback(local ? '本机地址已复制，仅可在本机预览。' : '贺卡链接已复制。');
-  } catch {
-    feedback(local ? '本机预览地址仅限本机使用，请从地址栏手动复制。' : '请从浏览器地址栏手动复制贺卡链接。');
-  }
-});
 
